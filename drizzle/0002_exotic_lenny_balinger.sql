@@ -1,0 +1,1 @@
+ALTER TABLE "products" ADD COLUMN "rate_popularity" integer;
